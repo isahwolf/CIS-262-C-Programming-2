@@ -1,0 +1,14 @@
+D:\Class Work\C# II\EmployeeApp\EmployeeApp\bin\Debug\net8.0\EmployeeApp.exe
+D:\Class Work\C# II\EmployeeApp\EmployeeApp\bin\Debug\net8.0\EmployeeApp.deps.json
+D:\Class Work\C# II\EmployeeApp\EmployeeApp\bin\Debug\net8.0\EmployeeApp.runtimeconfig.json
+D:\Class Work\C# II\EmployeeApp\EmployeeApp\bin\Debug\net8.0\EmployeeApp.dll
+D:\Class Work\C# II\EmployeeApp\EmployeeApp\bin\Debug\net8.0\EmployeeApp.pdb
+D:\Class Work\C# II\EmployeeApp\EmployeeApp\obj\Debug\net8.0\EmployeeApp.GeneratedMSBuildEditorConfig.editorconfig
+D:\Class Work\C# II\EmployeeApp\EmployeeApp\obj\Debug\net8.0\EmployeeApp.AssemblyInfoInputs.cache
+D:\Class Work\C# II\EmployeeApp\EmployeeApp\obj\Debug\net8.0\EmployeeApp.AssemblyInfo.cs
+D:\Class Work\C# II\EmployeeApp\EmployeeApp\obj\Debug\net8.0\EmployeeApp.csproj.CoreCompileInputs.cache
+D:\Class Work\C# II\EmployeeApp\EmployeeApp\obj\Debug\net8.0\EmployeeApp.dll
+D:\Class Work\C# II\EmployeeApp\EmployeeApp\obj\Debug\net8.0\refint\EmployeeApp.dll
+D:\Class Work\C# II\EmployeeApp\EmployeeApp\obj\Debug\net8.0\EmployeeApp.pdb
+D:\Class Work\C# II\EmployeeApp\EmployeeApp\obj\Debug\net8.0\EmployeeApp.genruntimeconfig.cache
+D:\Class Work\C# II\EmployeeApp\EmployeeApp\obj\Debug\net8.0\ref\EmployeeApp.dll

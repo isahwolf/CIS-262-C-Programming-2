@@ -1,0 +1,71 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Class Work\\C# II\\EmployeeAppP4\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{7CEAFD0B-4F07-45C6-8B5E-5D939CFE9BBC}|EmployeeAppP4\\EmployeeAppP4.csproj|d:\\class work\\c# ii\\employeeappp4\\employeeappp4\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7CEAFD0B-4F07-45C6-8B5E-5D939CFE9BBC}|EmployeeAppP4\\EmployeeAppP4.csproj|solutionrelative:employeeappp4\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7CEAFD0B-4F07-45C6-8B5E-5D939CFE9BBC}|EmployeeAppP4\\EmployeeAppP4.csproj|d:\\class work\\c# ii\\employeeappp4\\employeeappp4\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7CEAFD0B-4F07-45C6-8B5E-5D939CFE9BBC}|EmployeeAppP4\\EmployeeAppP4.csproj|solutionrelative:employeeappp4\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7CEAFD0B-4F07-45C6-8B5E-5D939CFE9BBC}|EmployeeAppP4\\EmployeeAppP4.csproj|d:\\class work\\c# ii\\employeeappp4\\employeeappp4\\employeecontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7CEAFD0B-4F07-45C6-8B5E-5D939CFE9BBC}|EmployeeAppP4\\EmployeeAppP4.csproj|solutionrelative:employeeappp4\\employeecontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Employee.cs",
+              "DocumentMoniker": "D:\\Class Work\\C# II\\EmployeeAppP4\\EmployeeAppP4\\Employee.cs",
+              "RelativeDocumentMoniker": "EmployeeAppP4\\Employee.cs",
+              "ToolTip": "D:\\Class Work\\C# II\\EmployeeAppP4\\EmployeeAppP4\\Employee.cs",
+              "RelativeToolTip": "EmployeeAppP4\\Employee.cs",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAiwAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-07T19:54:33.457Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "EmployeeContext.cs",
+              "DocumentMoniker": "D:\\Class Work\\C# II\\EmployeeAppP4\\EmployeeAppP4\\EmployeeContext.cs",
+              "RelativeDocumentMoniker": "EmployeeAppP4\\EmployeeContext.cs",
+              "ToolTip": "D:\\Class Work\\C# II\\EmployeeAppP4\\EmployeeAppP4\\EmployeeContext.cs",
+              "RelativeToolTip": "EmployeeAppP4\\EmployeeContext.cs",
+              "ViewState": "AgIAAB8AAAAAAAAAAAAwwAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-07T19:21:18.524Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Class Work\\C# II\\EmployeeAppP4\\EmployeeAppP4\\Program.cs",
+              "RelativeDocumentMoniker": "EmployeeAppP4\\Program.cs",
+              "ToolTip": "D:\\Class Work\\C# II\\EmployeeAppP4\\EmployeeAppP4\\Program.cs",
+              "RelativeToolTip": "EmployeeAppP4\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-07T19:17:38.621Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

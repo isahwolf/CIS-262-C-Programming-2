@@ -1,0 +1,14 @@
+D:\Class Work\C# II\BookSalesApp\BookSalesApp\bin\Debug\net8.0\BookSalesApp.exe
+D:\Class Work\C# II\BookSalesApp\BookSalesApp\bin\Debug\net8.0\BookSalesApp.deps.json
+D:\Class Work\C# II\BookSalesApp\BookSalesApp\bin\Debug\net8.0\BookSalesApp.runtimeconfig.json
+D:\Class Work\C# II\BookSalesApp\BookSalesApp\bin\Debug\net8.0\BookSalesApp.dll
+D:\Class Work\C# II\BookSalesApp\BookSalesApp\bin\Debug\net8.0\BookSalesApp.pdb
+D:\Class Work\C# II\BookSalesApp\BookSalesApp\obj\Debug\net8.0\BookSalesApp.GeneratedMSBuildEditorConfig.editorconfig
+D:\Class Work\C# II\BookSalesApp\BookSalesApp\obj\Debug\net8.0\BookSalesApp.AssemblyInfoInputs.cache
+D:\Class Work\C# II\BookSalesApp\BookSalesApp\obj\Debug\net8.0\BookSalesApp.AssemblyInfo.cs
+D:\Class Work\C# II\BookSalesApp\BookSalesApp\obj\Debug\net8.0\BookSalesApp.csproj.CoreCompileInputs.cache
+D:\Class Work\C# II\BookSalesApp\BookSalesApp\obj\Debug\net8.0\BookSalesApp.dll
+D:\Class Work\C# II\BookSalesApp\BookSalesApp\obj\Debug\net8.0\refint\BookSalesApp.dll
+D:\Class Work\C# II\BookSalesApp\BookSalesApp\obj\Debug\net8.0\BookSalesApp.pdb
+D:\Class Work\C# II\BookSalesApp\BookSalesApp\obj\Debug\net8.0\BookSalesApp.genruntimeconfig.cache
+D:\Class Work\C# II\BookSalesApp\BookSalesApp\obj\Debug\net8.0\ref\BookSalesApp.dll

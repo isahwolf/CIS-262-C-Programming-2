@@ -1,0 +1,14 @@
+D:\Class Work\C# II\ShapeHierarchy\ShapeHierarchy\bin\Debug\net8.0\ShapeHierarchy.exe
+D:\Class Work\C# II\ShapeHierarchy\ShapeHierarchy\bin\Debug\net8.0\ShapeHierarchy.deps.json
+D:\Class Work\C# II\ShapeHierarchy\ShapeHierarchy\bin\Debug\net8.0\ShapeHierarchy.runtimeconfig.json
+D:\Class Work\C# II\ShapeHierarchy\ShapeHierarchy\bin\Debug\net8.0\ShapeHierarchy.dll
+D:\Class Work\C# II\ShapeHierarchy\ShapeHierarchy\bin\Debug\net8.0\ShapeHierarchy.pdb
+D:\Class Work\C# II\ShapeHierarchy\ShapeHierarchy\obj\Debug\net8.0\ShapeHierarchy.GeneratedMSBuildEditorConfig.editorconfig
+D:\Class Work\C# II\ShapeHierarchy\ShapeHierarchy\obj\Debug\net8.0\ShapeHierarchy.AssemblyInfoInputs.cache
+D:\Class Work\C# II\ShapeHierarchy\ShapeHierarchy\obj\Debug\net8.0\ShapeHierarchy.AssemblyInfo.cs
+D:\Class Work\C# II\ShapeHierarchy\ShapeHierarchy\obj\Debug\net8.0\ShapeHierarchy.csproj.CoreCompileInputs.cache
+D:\Class Work\C# II\ShapeHierarchy\ShapeHierarchy\obj\Debug\net8.0\ShapeHierarchy.dll
+D:\Class Work\C# II\ShapeHierarchy\ShapeHierarchy\obj\Debug\net8.0\refint\ShapeHierarchy.dll
+D:\Class Work\C# II\ShapeHierarchy\ShapeHierarchy\obj\Debug\net8.0\ShapeHierarchy.pdb
+D:\Class Work\C# II\ShapeHierarchy\ShapeHierarchy\obj\Debug\net8.0\ShapeHierarchy.genruntimeconfig.cache
+D:\Class Work\C# II\ShapeHierarchy\ShapeHierarchy\obj\Debug\net8.0\ref\ShapeHierarchy.dll

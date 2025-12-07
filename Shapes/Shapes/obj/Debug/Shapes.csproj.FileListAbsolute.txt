@@ -1,0 +1,10 @@
+D:\Class Work\C# 2\Shapes\Shapes\bin\Debug\Shapes.exe.config
+D:\Class Work\C# 2\Shapes\Shapes\bin\Debug\Shapes.exe
+D:\Class Work\C# 2\Shapes\Shapes\bin\Debug\Shapes.pdb
+D:\Class Work\C# 2\Shapes\Shapes\obj\Debug\Shapes.csproj.AssemblyReference.cache
+D:\Class Work\C# 2\Shapes\Shapes\obj\Debug\Shapes.Form1.resources
+D:\Class Work\C# 2\Shapes\Shapes\obj\Debug\Shapes.Properties.Resources.resources
+D:\Class Work\C# 2\Shapes\Shapes\obj\Debug\Shapes.csproj.GenerateResource.cache
+D:\Class Work\C# 2\Shapes\Shapes\obj\Debug\Shapes.csproj.CoreCompileInputs.cache
+D:\Class Work\C# 2\Shapes\Shapes\obj\Debug\Shapes.exe
+D:\Class Work\C# 2\Shapes\Shapes\obj\Debug\Shapes.pdb

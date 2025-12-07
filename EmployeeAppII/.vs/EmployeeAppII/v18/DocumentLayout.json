@@ -1,0 +1,54 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Class Work\\C# II\\EmployeeAppII\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D8BBEED9-8628-4BC1-B7B3-FDCD23C07459}|EmployeeAppII\\EmployeeAppII.csproj|d:\\class work\\c# ii\\employeeappii\\employeeappii\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D8BBEED9-8628-4BC1-B7B3-FDCD23C07459}|EmployeeAppII\\EmployeeAppII.csproj|solutionrelative:employeeappii\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D8BBEED9-8628-4BC1-B7B3-FDCD23C07459}|EmployeeAppII\\EmployeeAppII.csproj|d:\\class work\\c# ii\\employeeappii\\employeeappii\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D8BBEED9-8628-4BC1-B7B3-FDCD23C07459}|EmployeeAppII\\EmployeeAppII.csproj|solutionrelative:employeeappii\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Employee.cs",
+              "DocumentMoniker": "D:\\Class Work\\C# II\\EmployeeAppII\\EmployeeAppII\\Employee.cs",
+              "RelativeDocumentMoniker": "EmployeeAppII\\Employee.cs",
+              "ToolTip": "D:\\Class Work\\C# II\\EmployeeAppII\\EmployeeAppII\\Employee.cs",
+              "RelativeToolTip": "EmployeeAppII\\Employee.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAADwvyoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-09-04T18:07:30.505Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Class Work\\C# II\\EmployeeAppII\\EmployeeAppII\\Program.cs",
+              "RelativeDocumentMoniker": "EmployeeAppII\\Program.cs",
+              "ToolTip": "D:\\Class Work\\C# II\\EmployeeAppII\\EmployeeAppII\\Program.cs",
+              "RelativeToolTip": "EmployeeAppII\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAFsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-09-04T18:06:50.977Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

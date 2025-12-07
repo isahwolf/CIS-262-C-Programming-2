@@ -1,0 +1,14 @@
+D:\Class Work\C# II\Exam3\Exam3\bin\Debug\net8.0\Exam3.exe
+D:\Class Work\C# II\Exam3\Exam3\bin\Debug\net8.0\Exam3.deps.json
+D:\Class Work\C# II\Exam3\Exam3\bin\Debug\net8.0\Exam3.runtimeconfig.json
+D:\Class Work\C# II\Exam3\Exam3\bin\Debug\net8.0\Exam3.dll
+D:\Class Work\C# II\Exam3\Exam3\bin\Debug\net8.0\Exam3.pdb
+D:\Class Work\C# II\Exam3\Exam3\obj\Debug\net8.0\Exam3.GeneratedMSBuildEditorConfig.editorconfig
+D:\Class Work\C# II\Exam3\Exam3\obj\Debug\net8.0\Exam3.AssemblyInfoInputs.cache
+D:\Class Work\C# II\Exam3\Exam3\obj\Debug\net8.0\Exam3.AssemblyInfo.cs
+D:\Class Work\C# II\Exam3\Exam3\obj\Debug\net8.0\Exam3.csproj.CoreCompileInputs.cache
+D:\Class Work\C# II\Exam3\Exam3\obj\Debug\net8.0\Exam3.dll
+D:\Class Work\C# II\Exam3\Exam3\obj\Debug\net8.0\refint\Exam3.dll
+D:\Class Work\C# II\Exam3\Exam3\obj\Debug\net8.0\Exam3.pdb
+D:\Class Work\C# II\Exam3\Exam3\obj\Debug\net8.0\Exam3.genruntimeconfig.cache
+D:\Class Work\C# II\Exam3\Exam3\obj\Debug\net8.0\ref\Exam3.dll

@@ -1,0 +1,14 @@
+D:\Class Work\C# II\Auto Sales App\Auto Sales App\bin\Debug\net8.0\Auto Sales App.exe
+D:\Class Work\C# II\Auto Sales App\Auto Sales App\bin\Debug\net8.0\Auto Sales App.deps.json
+D:\Class Work\C# II\Auto Sales App\Auto Sales App\bin\Debug\net8.0\Auto Sales App.runtimeconfig.json
+D:\Class Work\C# II\Auto Sales App\Auto Sales App\bin\Debug\net8.0\Auto Sales App.dll
+D:\Class Work\C# II\Auto Sales App\Auto Sales App\bin\Debug\net8.0\Auto Sales App.pdb
+D:\Class Work\C# II\Auto Sales App\Auto Sales App\obj\Debug\net8.0\Auto Sales App.GeneratedMSBuildEditorConfig.editorconfig
+D:\Class Work\C# II\Auto Sales App\Auto Sales App\obj\Debug\net8.0\Auto Sales App.AssemblyInfoInputs.cache
+D:\Class Work\C# II\Auto Sales App\Auto Sales App\obj\Debug\net8.0\Auto Sales App.AssemblyInfo.cs
+D:\Class Work\C# II\Auto Sales App\Auto Sales App\obj\Debug\net8.0\Auto Sales App.csproj.CoreCompileInputs.cache
+D:\Class Work\C# II\Auto Sales App\Auto Sales App\obj\Debug\net8.0\Auto Sales App.dll
+D:\Class Work\C# II\Auto Sales App\Auto Sales App\obj\Debug\net8.0\refint\Auto Sales App.dll
+D:\Class Work\C# II\Auto Sales App\Auto Sales App\obj\Debug\net8.0\Auto Sales App.pdb
+D:\Class Work\C# II\Auto Sales App\Auto Sales App\obj\Debug\net8.0\Auto Sales App.genruntimeconfig.cache
+D:\Class Work\C# II\Auto Sales App\Auto Sales App\obj\Debug\net8.0\ref\Auto Sales App.dll

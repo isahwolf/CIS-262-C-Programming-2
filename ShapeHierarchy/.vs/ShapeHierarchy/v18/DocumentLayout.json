@@ -1,0 +1,149 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Class Work\\C# II\\ShapeHierarchy\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{8A2ED5A2-C4F5-4755-A33C-5F50297D40DA}|ShapeHierarchy\\ShapeHierarchy.csproj|d:\\class work\\c# ii\\shapehierarchy\\shapehierarchy\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8A2ED5A2-C4F5-4755-A33C-5F50297D40DA}|ShapeHierarchy\\ShapeHierarchy.csproj|solutionrelative:shapehierarchy\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8A2ED5A2-C4F5-4755-A33C-5F50297D40DA}|ShapeHierarchy\\ShapeHierarchy.csproj|d:\\class work\\c# ii\\shapehierarchy\\shapehierarchy\\sphere.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8A2ED5A2-C4F5-4755-A33C-5F50297D40DA}|ShapeHierarchy\\ShapeHierarchy.csproj|solutionrelative:shapehierarchy\\sphere.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8A2ED5A2-C4F5-4755-A33C-5F50297D40DA}|ShapeHierarchy\\ShapeHierarchy.csproj|d:\\class work\\c# ii\\shapehierarchy\\shapehierarchy\\square.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8A2ED5A2-C4F5-4755-A33C-5F50297D40DA}|ShapeHierarchy\\ShapeHierarchy.csproj|solutionrelative:shapehierarchy\\square.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8A2ED5A2-C4F5-4755-A33C-5F50297D40DA}|ShapeHierarchy\\ShapeHierarchy.csproj|d:\\class work\\c# ii\\shapehierarchy\\shapehierarchy\\twodimensionalshape.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8A2ED5A2-C4F5-4755-A33C-5F50297D40DA}|ShapeHierarchy\\ShapeHierarchy.csproj|solutionrelative:shapehierarchy\\twodimensionalshape.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8A2ED5A2-C4F5-4755-A33C-5F50297D40DA}|ShapeHierarchy\\ShapeHierarchy.csproj|d:\\class work\\c# ii\\shapehierarchy\\shapehierarchy\\threedimensionalshape.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8A2ED5A2-C4F5-4755-A33C-5F50297D40DA}|ShapeHierarchy\\ShapeHierarchy.csproj|solutionrelative:shapehierarchy\\threedimensionalshape.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8A2ED5A2-C4F5-4755-A33C-5F50297D40DA}|ShapeHierarchy\\ShapeHierarchy.csproj|d:\\class work\\c# ii\\shapehierarchy\\shapehierarchy\\shape.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8A2ED5A2-C4F5-4755-A33C-5F50297D40DA}|ShapeHierarchy\\ShapeHierarchy.csproj|solutionrelative:shapehierarchy\\shape.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8A2ED5A2-C4F5-4755-A33C-5F50297D40DA}|ShapeHierarchy\\ShapeHierarchy.csproj|d:\\class work\\c# ii\\shapehierarchy\\shapehierarchy\\circle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8A2ED5A2-C4F5-4755-A33C-5F50297D40DA}|ShapeHierarchy\\ShapeHierarchy.csproj|solutionrelative:shapehierarchy\\circle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8A2ED5A2-C4F5-4755-A33C-5F50297D40DA}|ShapeHierarchy\\ShapeHierarchy.csproj|d:\\class work\\c# ii\\shapehierarchy\\shapehierarchy\\cube.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8A2ED5A2-C4F5-4755-A33C-5F50297D40DA}|ShapeHierarchy\\ShapeHierarchy.csproj|solutionrelative:shapehierarchy\\cube.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Circle.cs",
+              "DocumentMoniker": "D:\\Class Work\\C# II\\ShapeHierarchy\\ShapeHierarchy\\Circle.cs",
+              "RelativeDocumentMoniker": "ShapeHierarchy\\Circle.cs",
+              "ToolTip": "D:\\Class Work\\C# II\\ShapeHierarchy\\ShapeHierarchy\\Circle.cs",
+              "RelativeToolTip": "ShapeHierarchy\\Circle.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABkAAAAbAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-03T23:33:24.902Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Cube.cs",
+              "DocumentMoniker": "D:\\Class Work\\C# II\\ShapeHierarchy\\ShapeHierarchy\\Cube.cs",
+              "RelativeDocumentMoniker": "ShapeHierarchy\\Cube.cs",
+              "ToolTip": "D:\\Class Work\\C# II\\ShapeHierarchy\\ShapeHierarchy\\Cube.cs",
+              "RelativeToolTip": "ShapeHierarchy\\Cube.cs",
+              "ViewState": "AQIAAAoAAAAAAAAAAAAmwBsAAAAwAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-03T23:31:28.454Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Sphere.cs",
+              "DocumentMoniker": "D:\\Class Work\\C# II\\ShapeHierarchy\\ShapeHierarchy\\Sphere.cs",
+              "RelativeDocumentMoniker": "ShapeHierarchy\\Sphere.cs",
+              "ToolTip": "D:\\Class Work\\C# II\\ShapeHierarchy\\ShapeHierarchy\\Sphere.cs",
+              "RelativeToolTip": "ShapeHierarchy\\Sphere.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAACEAAAAuAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-03T23:27:23.172Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Square.cs",
+              "DocumentMoniker": "D:\\Class Work\\C# II\\ShapeHierarchy\\ShapeHierarchy\\Square.cs",
+              "RelativeDocumentMoniker": "ShapeHierarchy\\Square.cs",
+              "ToolTip": "D:\\Class Work\\C# II\\ShapeHierarchy\\ShapeHierarchy\\Square.cs",
+              "RelativeToolTip": "ShapeHierarchy\\Square.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABkAAAAbAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-03T23:23:33.731Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ThreeDimensionalShape.cs",
+              "DocumentMoniker": "D:\\Class Work\\C# II\\ShapeHierarchy\\ShapeHierarchy\\ThreeDimensionalShape.cs",
+              "RelativeDocumentMoniker": "ShapeHierarchy\\ThreeDimensionalShape.cs",
+              "ToolTip": "D:\\Class Work\\C# II\\ShapeHierarchy\\ShapeHierarchy\\ThreeDimensionalShape.cs",
+              "RelativeToolTip": "ShapeHierarchy\\ThreeDimensionalShape.cs",
+              "ViewState": "AQIAAAEAAAAAAAAAAAAiwAwAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-03T23:21:06.478Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "TwoDimensionalShape.cs",
+              "DocumentMoniker": "D:\\Class Work\\C# II\\ShapeHierarchy\\ShapeHierarchy\\TwoDimensionalShape.cs",
+              "RelativeDocumentMoniker": "ShapeHierarchy\\TwoDimensionalShape.cs",
+              "ToolTip": "D:\\Class Work\\C# II\\ShapeHierarchy\\ShapeHierarchy\\TwoDimensionalShape.cs",
+              "RelativeToolTip": "ShapeHierarchy\\TwoDimensionalShape.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABEAAAAxAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-03T23:17:49.253Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Shape.cs",
+              "DocumentMoniker": "D:\\Class Work\\C# II\\ShapeHierarchy\\ShapeHierarchy\\Shape.cs",
+              "RelativeDocumentMoniker": "ShapeHierarchy\\Shape.cs",
+              "ToolTip": "D:\\Class Work\\C# II\\ShapeHierarchy\\ShapeHierarchy\\Shape.cs",
+              "RelativeToolTip": "ShapeHierarchy\\Shape.cs",
+              "ViewState": "AQIAAAMAAAAAAAAAAAAAABIAAAAzAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-03T23:15:18.286Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Class Work\\C# II\\ShapeHierarchy\\ShapeHierarchy\\Program.cs",
+              "RelativeDocumentMoniker": "ShapeHierarchy\\Program.cs",
+              "ToolTip": "D:\\Class Work\\C# II\\ShapeHierarchy\\ShapeHierarchy\\Program.cs",
+              "RelativeToolTip": "ShapeHierarchy\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-03T23:15:01.525Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

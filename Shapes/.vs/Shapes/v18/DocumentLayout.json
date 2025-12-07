@@ -1,0 +1,85 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Class Work\\C# II\\Shapes\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{C137836F-3CFB-4846-BFA0-B8545722935D}|Shapes\\Shapes.csproj|D:\\Class Work\\C# II\\Shapes\\shapes\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C137836F-3CFB-4846-BFA0-B8545722935D}|Shapes\\Shapes.csproj|solutionrelative:shapes\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C137836F-3CFB-4846-BFA0-B8545722935D}|Shapes\\Shapes.csproj|d:\\class work\\c# ii\\shapes\\shapes\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{C137836F-3CFB-4846-BFA0-B8545722935D}|Shapes\\Shapes.csproj|solutionrelative:shapes\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C137836F-3CFB-4846-BFA0-B8545722935D}|Shapes\\Shapes.csproj|D:\\Class Work\\C# II\\Shapes\\shapes\\sphere.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C137836F-3CFB-4846-BFA0-B8545722935D}|Shapes\\Shapes.csproj|solutionrelative:shapes\\sphere.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C137836F-3CFB-4846-BFA0-B8545722935D}|Shapes\\Shapes.csproj|D:\\Class Work\\C# II\\Shapes\\shapes\\cube.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C137836F-3CFB-4846-BFA0-B8545722935D}|Shapes\\Shapes.csproj|solutionrelative:shapes\\cube.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Cube.cs",
+              "DocumentMoniker": "D:\\Class Work\\C# II\\Shapes\\Shapes\\Cube.cs",
+              "RelativeDocumentMoniker": "Shapes\\Cube.cs",
+              "ToolTip": "D:\\Class Work\\C# II\\Shapes\\Shapes\\Cube.cs",
+              "RelativeToolTip": "Shapes\\Cube.cs",
+              "ViewState": "AQIAAA4AAAAAAAAAAAAAwCUAAAANAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-08-28T17:20:02.033Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Sphere.cs",
+              "DocumentMoniker": "D:\\Class Work\\C# II\\Shapes\\Shapes\\Sphere.cs",
+              "RelativeDocumentMoniker": "Shapes\\Sphere.cs",
+              "ToolTip": "D:\\Class Work\\C# II\\Shapes\\Shapes\\Sphere.cs",
+              "RelativeToolTip": "Shapes\\Sphere.cs",
+              "ViewState": "AQIAADIAAAAAAAAAAAAgwDgAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-08-28T17:20:02.05Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "D:\\Class Work\\C# II\\Shapes\\Shapes\\Form1.cs",
+              "RelativeDocumentMoniker": "Shapes\\Form1.cs",
+              "ToolTip": "D:\\Class Work\\C# II\\Shapes\\Shapes\\Form1.cs",
+              "RelativeToolTip": "Shapes\\Form1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-08-28T17:20:02.143Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "D:\\Class Work\\C# II\\Shapes\\Shapes\\Form1.cs",
+              "RelativeDocumentMoniker": "Shapes\\Form1.cs",
+              "ToolTip": "D:\\Class Work\\C# II\\Shapes\\Shapes\\Form1.cs [Design]",
+              "RelativeToolTip": "Shapes\\Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-08-28T17:20:02.184Z",
+              "EditorCaption": " [Design]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

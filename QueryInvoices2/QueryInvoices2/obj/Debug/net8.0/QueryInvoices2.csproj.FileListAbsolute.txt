@@ -1,0 +1,14 @@
+D:\Class Work\C# II\QueryInvoices2\QueryInvoices2\bin\Debug\net8.0\QueryInvoices2.exe
+D:\Class Work\C# II\QueryInvoices2\QueryInvoices2\bin\Debug\net8.0\QueryInvoices2.deps.json
+D:\Class Work\C# II\QueryInvoices2\QueryInvoices2\bin\Debug\net8.0\QueryInvoices2.runtimeconfig.json
+D:\Class Work\C# II\QueryInvoices2\QueryInvoices2\bin\Debug\net8.0\QueryInvoices2.dll
+D:\Class Work\C# II\QueryInvoices2\QueryInvoices2\bin\Debug\net8.0\QueryInvoices2.pdb
+D:\Class Work\C# II\QueryInvoices2\QueryInvoices2\obj\Debug\net8.0\QueryInvoices2.GeneratedMSBuildEditorConfig.editorconfig
+D:\Class Work\C# II\QueryInvoices2\QueryInvoices2\obj\Debug\net8.0\QueryInvoices2.AssemblyInfoInputs.cache
+D:\Class Work\C# II\QueryInvoices2\QueryInvoices2\obj\Debug\net8.0\QueryInvoices2.AssemblyInfo.cs
+D:\Class Work\C# II\QueryInvoices2\QueryInvoices2\obj\Debug\net8.0\QueryInvoices2.csproj.CoreCompileInputs.cache
+D:\Class Work\C# II\QueryInvoices2\QueryInvoices2\obj\Debug\net8.0\QueryInvoices2.dll
+D:\Class Work\C# II\QueryInvoices2\QueryInvoices2\obj\Debug\net8.0\refint\QueryInvoices2.dll
+D:\Class Work\C# II\QueryInvoices2\QueryInvoices2\obj\Debug\net8.0\QueryInvoices2.pdb
+D:\Class Work\C# II\QueryInvoices2\QueryInvoices2\obj\Debug\net8.0\QueryInvoices2.genruntimeconfig.cache
+D:\Class Work\C# II\QueryInvoices2\QueryInvoices2\obj\Debug\net8.0\ref\QueryInvoices2.dll

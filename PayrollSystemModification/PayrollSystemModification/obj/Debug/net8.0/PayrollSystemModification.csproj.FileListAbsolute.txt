@@ -1,0 +1,14 @@
+D:\Class Work\C# II\PayrollSystemModification\PayrollSystemModification\bin\Debug\net8.0\PayrollSystemModification.exe
+D:\Class Work\C# II\PayrollSystemModification\PayrollSystemModification\bin\Debug\net8.0\PayrollSystemModification.deps.json
+D:\Class Work\C# II\PayrollSystemModification\PayrollSystemModification\bin\Debug\net8.0\PayrollSystemModification.runtimeconfig.json
+D:\Class Work\C# II\PayrollSystemModification\PayrollSystemModification\bin\Debug\net8.0\PayrollSystemModification.dll
+D:\Class Work\C# II\PayrollSystemModification\PayrollSystemModification\bin\Debug\net8.0\PayrollSystemModification.pdb
+D:\Class Work\C# II\PayrollSystemModification\PayrollSystemModification\obj\Debug\net8.0\PayrollSystemModification.GeneratedMSBuildEditorConfig.editorconfig
+D:\Class Work\C# II\PayrollSystemModification\PayrollSystemModification\obj\Debug\net8.0\PayrollSystemModification.AssemblyInfoInputs.cache
+D:\Class Work\C# II\PayrollSystemModification\PayrollSystemModification\obj\Debug\net8.0\PayrollSystemModification.AssemblyInfo.cs
+D:\Class Work\C# II\PayrollSystemModification\PayrollSystemModification\obj\Debug\net8.0\PayrollSystemModification.csproj.CoreCompileInputs.cache
+D:\Class Work\C# II\PayrollSystemModification\PayrollSystemModification\obj\Debug\net8.0\PayrollSystemModification.dll
+D:\Class Work\C# II\PayrollSystemModification\PayrollSystemModification\obj\Debug\net8.0\refint\PayrollSystemModification.dll
+D:\Class Work\C# II\PayrollSystemModification\PayrollSystemModification\obj\Debug\net8.0\PayrollSystemModification.pdb
+D:\Class Work\C# II\PayrollSystemModification\PayrollSystemModification\obj\Debug\net8.0\PayrollSystemModification.genruntimeconfig.cache
+D:\Class Work\C# II\PayrollSystemModification\PayrollSystemModification\obj\Debug\net8.0\ref\PayrollSystemModification.dll

@@ -1,0 +1,85 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Class Work\\C# II\\AccountInheritanceHierarchy\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{3EDDCD53-7A58-4BB7-A810-45D30D452B91}|AccountInheritanceHierarchy\\AccountInheritanceHierarchy.csproj|d:\\class work\\c# ii\\accountinheritancehierarchy\\accountinheritancehierarchy\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3EDDCD53-7A58-4BB7-A810-45D30D452B91}|AccountInheritanceHierarchy\\AccountInheritanceHierarchy.csproj|solutionrelative:accountinheritancehierarchy\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3EDDCD53-7A58-4BB7-A810-45D30D452B91}|AccountInheritanceHierarchy\\AccountInheritanceHierarchy.csproj|d:\\class work\\c# ii\\accountinheritancehierarchy\\accountinheritancehierarchy\\checkingaccount.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3EDDCD53-7A58-4BB7-A810-45D30D452B91}|AccountInheritanceHierarchy\\AccountInheritanceHierarchy.csproj|solutionrelative:accountinheritancehierarchy\\checkingaccount.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3EDDCD53-7A58-4BB7-A810-45D30D452B91}|AccountInheritanceHierarchy\\AccountInheritanceHierarchy.csproj|d:\\class work\\c# ii\\accountinheritancehierarchy\\accountinheritancehierarchy\\savingsaccount.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3EDDCD53-7A58-4BB7-A810-45D30D452B91}|AccountInheritanceHierarchy\\AccountInheritanceHierarchy.csproj|solutionrelative:accountinheritancehierarchy\\savingsaccount.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3EDDCD53-7A58-4BB7-A810-45D30D452B91}|AccountInheritanceHierarchy\\AccountInheritanceHierarchy.csproj|d:\\class work\\c# ii\\accountinheritancehierarchy\\accountinheritancehierarchy\\account.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3EDDCD53-7A58-4BB7-A810-45D30D452B91}|AccountInheritanceHierarchy\\AccountInheritanceHierarchy.csproj|solutionrelative:accountinheritancehierarchy\\account.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Account.cs",
+              "DocumentMoniker": "D:\\Class Work\\C# II\\AccountInheritanceHierarchy\\AccountInheritanceHierarchy\\Account.cs",
+              "RelativeDocumentMoniker": "AccountInheritanceHierarchy\\Account.cs",
+              "ToolTip": "D:\\Class Work\\C# II\\AccountInheritanceHierarchy\\AccountInheritanceHierarchy\\Account.cs",
+              "RelativeToolTip": "AccountInheritanceHierarchy\\Account.cs",
+              "ViewState": "AQIAABEAAAAAAAAAAAAuwCcAAAAJAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-18T22:26:51.624Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "SavingsAccount.cs",
+              "DocumentMoniker": "D:\\Class Work\\C# II\\AccountInheritanceHierarchy\\AccountInheritanceHierarchy\\SavingsAccount.cs",
+              "RelativeDocumentMoniker": "AccountInheritanceHierarchy\\SavingsAccount.cs",
+              "ToolTip": "D:\\Class Work\\C# II\\AccountInheritanceHierarchy\\AccountInheritanceHierarchy\\SavingsAccount.cs",
+              "RelativeToolTip": "AccountInheritanceHierarchy\\SavingsAccount.cs",
+              "ViewState": "AQIAAAMAAAAAAAAAAAAAABUAAAAJAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-18T22:27:00.701Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "CheckingAccount.cs",
+              "DocumentMoniker": "D:\\Class Work\\C# II\\AccountInheritanceHierarchy\\AccountInheritanceHierarchy\\CheckingAccount.cs",
+              "RelativeDocumentMoniker": "AccountInheritanceHierarchy\\CheckingAccount.cs",
+              "ToolTip": "D:\\Class Work\\C# II\\AccountInheritanceHierarchy\\AccountInheritanceHierarchy\\CheckingAccount.cs",
+              "RelativeToolTip": "AccountInheritanceHierarchy\\CheckingAccount.cs",
+              "ViewState": "AQIAAAYAAAAAAAAAAAAiwB0AAAAfAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-18T22:27:09.639Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Class Work\\C# II\\AccountInheritanceHierarchy\\AccountInheritanceHierarchy\\Program.cs",
+              "RelativeDocumentMoniker": "AccountInheritanceHierarchy\\Program.cs",
+              "ToolTip": "D:\\Class Work\\C# II\\AccountInheritanceHierarchy\\AccountInheritanceHierarchy\\Program.cs",
+              "RelativeToolTip": "AccountInheritanceHierarchy\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-18T22:26:14.33Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
